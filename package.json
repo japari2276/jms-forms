@@ -1,0 +1,8 @@
+{
+  "name": "jms-forms",
+  "private": true,
+  "type": "module",
+  "description": "JMS Online form service: client website forms emailed to the client (demo stage goes to JMS).",
+  "scripts": { "test": "node --test test/*.test.js" },
+  "engines": { "node": ">=20" }
+}

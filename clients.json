@@ -1,0 +1,13 @@
+{
+  "_readme": "One entry per client site. stage: demo (JMS testing) or live. client_email: blank until the client gives it. See README.md.",
+  "nextdirection": {
+    "name": "Next Direction",
+    "origins": ["https://www.nextdirection.co.nz", "https://nextdirection.co.nz"],
+    "stage": "demo",
+    "client_email": "",
+    "forms": {
+      "contact": { "label": "Personnel request" },
+      "apply": { "label": "Job application", "allow_file": true }
+    }
+  }
+}
